@@ -30,6 +30,8 @@ function isNotice(text: string): boolean {
   if (!/retype everything/i.test(text)) return false;
   // The corporate voice stays calm while it ruins your afternoon.
   if (/!/.test(text)) return false;
+  // It never apologises; an apology would let the site off the hook.
+  if (/sorry|apolog/i.test(text)) return false;
   return true;
 }
 
